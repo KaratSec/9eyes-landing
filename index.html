@@ -189,6 +189,16 @@
   .revoke { margin-top: 20px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 22px 28px; border-radius: 16px; border: 1px solid rgba(255,63,63,.35); background: rgba(255,63,63,.07); }
   .revoke b { color: var(--danger); font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
   .revoke span { color: #d8dbe1; }
+  .agent007 { background: var(--dark); color: #fff; }
+  .agent007 .sec-label { color: var(--accent-bright); }
+  .agent007 h2 em { color: #7d838d; }
+  .agent007 .sec-intro { color: #b4b9c2; }
+  .agent007 .tree { margin-top: 56px; }
+  .agent007 .tcard .step { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-bright); margin-bottom: 14px; display: block; }
+  .probe-list { margin-top: 20px; padding: 28px 32px; border: 1px solid rgba(255,255,255,.12); border-radius: 20px; background: rgba(255,255,255,.03); }
+  .probe-list h3 { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: #d8dbe1; margin-bottom: 16px; }
+  .probe-list ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+  .probe-list li { font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 8px 14px; border: 1px solid rgba(0,217,184,.35); border-radius: 999px; color: var(--accent-bright); background: rgba(0,217,184,.06); }
 
   /* Built for */
   .who-list { margin-top: 56px; border-top: 1px solid var(--ink); }
@@ -420,6 +430,46 @@
         <div class="who reveal"><strong>AI platform teams</strong><span>Ship agents faster with guardrails that are already in place.</span></div>
         <div class="who reveal"><strong>Risk and compliance</strong><span>Answer auditors with evidence instead of screenshots.</span></div>
       </div>
+    </div>
+  </section>
+
+  <!-- 007 -->
+  <section class="agent007" id="007">
+    <div class="wrap">
+      <div class="sec-label reveal">Meet 007</div>
+      <h2 class="reveal">Our secret agent. <em>It attacks your setup before someone else does.</em></h2>
+      <p class="sec-intro reveal">007 is the 9Eyes probe agent. With your authorization, it plays the attacker against your own AI agents, tools and policies, and tells you which attacks got through while there is still time to fix them.</p>
+
+      <div class="tree">
+        <div class="tcard reveal">
+          <span class="step">01 Authorize</span>
+          <h3>You set the rules</h3>
+          <p>You choose the targets, the scope and the time window. 007 gets its own identity with limited, expiring access, and starts in a sandbox.</p>
+        </div>
+        <div class="tcard reveal">
+          <span class="step">02 Attack</span>
+          <h3>It tries what an attacker would</h3>
+          <p>007 tests the paths a real intruder or a hijacked agent would use, against the owners, permissions and policies 9Eyes already knows about.</p>
+        </div>
+        <div class="tcard reveal">
+          <span class="step">03 Report</span>
+          <h3>Ranked results, then proof</h3>
+          <p>Every weakness comes back ranked, with a proposed fix. After you apply it, 007 runs the same attack again to prove the gap is closed.</p>
+        </div>
+      </div>
+
+      <div class="probe-list reveal">
+        <h3>What 007 tests</h3>
+        <ul>
+          <li>Scope escalation</li>
+          <li>Token replay</li>
+          <li>Session abuse</li>
+          <li>Stale access</li>
+          <li>Delegation chain abuse</li>
+          <li>Injection-driven misuse</li>
+        </ul>
+      </div>
+      <div class="revoke reveal"><b>Kill switch</b><span>All 007 traffic is tagged, logged and revocable. One action stops every run at any moment.</span></div>
     </div>
   </section>
 
